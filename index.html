@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <form action="./submit.html" method="get">
+    <img src="https://vectorseek.com/wp-content/uploads/2023/08/Saylani-Welfare-International-trust-Logo-Vector.svg-.png" 
+    alt="" width="400px" height="100px">
+    <h1>Saylani Online Academy</h1>
+    <table bgcolor="lightgray">
+        <tr>
+            <td colspan="2" align="center"><h2 style="text-align: center;">Student Registration Form</h2></td>
+        </tr>
+        <tr>
+           <td><label>Name:</label></td>
+            <td><input type="text" minlength="5" maxlength="10" name="user name" placeholder="Enter Your Name" size="19" required></td>
+        </tr>
+        <tr>
+            <td><label>Father Name:</label></td>
+            <td><input type="text" minlength="5" maxlength="10" name="user father name" placeholder="Enter Your Father Name" size="19" required></td>
+        </tr>
+        <tr>
+            <td><label>Password:</label></td>
+            <td><input type="password" minlength="4" maxlength="10" placeholder="Enter Your Password" size="19" name="user password" required></td>
+        </tr>
+        <tr>
+            <td><label>Address:</label></td>
+            <td><textarea name="user address" rows="4" cols="20" placeholder="Address" required></textarea></td>
+        </tr>
+        <tr>
+          <td><Label>Gender:</Label></td>
+             <td> <input type="radio" id="male" name="gender" value="MALE" size="5" required />
+        <label for="male"> Male</label>
+
+         <input type="radio" id="female" name="gender" value="FEMALE" size="5" required />
+        <label for="female">Female</label></td>
+        </tr>
+        <tr>
+            <td><label>Language:</label></td>
+            <td><input type="checkbox" value="Urdu" id="urdu" ><label for="urdu">Urdu</label>
+                <input type="checkbox" value="English" id="eng"><label for="eng">English</label>
+                <input type="checkbox" value="Arabic" id="arabic"><label for="arabic">Arabic</label>
+                <input type="checkbox" value="Chines" id="chines"><label for="chines">Chines</label></td>
+        </tr>
+        <tr>
+            <td><label>DOB:</label></td>
+            <td><input type="date" required></td>
+        </tr>
+        <tr>
+            <td><label>Email Id:</label></td>
+            <td><input type="email" name="user email" placeholder="Enter your Email ID" required></td>
+        </tr>
+        <tr>
+            <td><label>Mobile No:</label></td>
+            <td><input type="number" name="user number" placeholder="Mbile Number"  minlength="10" maxlength="18" required></td>
+        </tr>
+        <tr> 
+            <td><label>City:</label></td>
+            <td><select name="" id="" required>
+                <option value="Select city" disabled selected>Select Your City</option>
+                <option value="">Hyderabad</option>
+                <option value="">Karachi</option>
+                <option value="">Lahore</option>
+            </select></td>
+        </tr>
+        <tr>
+            <td><label>Hobbies:</label></td>
+            <td>
+                <select name="" id="" multiple size="1">
+                    <option value="select your hobbies" disabled >Select Your Hoobies</option>
+                    <option value="">Circket</option>
+                    <option value="">Football</option>
+                    <option value="">Tennis</option>
+                    <option value="">Hockey</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td><label>Picture Upload:</label></td>
+            <td><input type="file" accept="images" required></td>
+        </tr>
+        <tr>
+            <td><input type="submit" placeholder="Submit Form"></td>
+        </tr>
+    </table>
+        </form>
+    </center>
+</body>
+</html>
